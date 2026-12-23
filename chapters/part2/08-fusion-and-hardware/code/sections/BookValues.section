@@ -1,0 +1,20 @@
+Identifier: "BookValues"
+DisplayName: "本文で確かめる値"
+Header {
+  Metrics {
+    Label: "L2のミスのセクタ"
+    Name: "lts__t_sectors_lookup_miss.sum"
+  }
+  Metrics {
+    Label: "ローカルメモリを読んだバイト"
+    Name: "l1tex__t_bytes_pipe_lsu_mem_local_op_ld.sum"
+  }
+  Metrics {
+    Label: "ローカルメモリに書いたバイト"
+    Name: "l1tex__t_bytes_pipe_lsu_mem_local_op_st.sum"
+  }
+  Metrics {
+    Label: "メモリの読み込みを待つワープ（発行1回あたり）"
+    Name: "smsp__average_warps_issue_stalled_long_scoreboard_per_issue_active.ratio"
+  }
+}

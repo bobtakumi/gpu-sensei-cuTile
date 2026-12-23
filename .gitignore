@@ -1,0 +1,6 @@
+.gpu-ai/
+tutor/reader.md
+__pycache__/
+*.nsys-rep
+*.ncu-rep
+*.sqlite

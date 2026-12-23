@@ -1,0 +1,12 @@
+Identifier: "BookValues"
+DisplayName: "本文で確かめる値"
+Header {
+  Metrics {
+    Label: "Tensorパイプの使用率"
+    Name: "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_active"
+  }
+  Metrics {
+    Label: "L2のミスのセクタ"
+    Name: "lts__t_sectors_lookup_miss.sum"
+  }
+}

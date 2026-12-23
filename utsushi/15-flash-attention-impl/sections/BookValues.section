@@ -1,0 +1,12 @@
+Identifier: "BookValues"
+DisplayName: "本文で確かめる値"
+Header {
+  Metrics {
+    Label: "時間"
+    Name: "gpu__time_duration.sum"
+  }
+  Metrics {
+    Label: "DRAMへのリクエスト量"
+    Name: "lts__t_bytes.sum"
+  }
+}
