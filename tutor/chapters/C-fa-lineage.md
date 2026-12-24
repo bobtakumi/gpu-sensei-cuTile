@@ -1,6 +1,6 @@
 # 付録 C FlashAttention の系譜
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/fa-lineage
+- 本文: `book/C-fa-lineage.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/fa-lineage ）
 
 ## 節
 

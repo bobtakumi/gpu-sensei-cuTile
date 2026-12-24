@@ -55,7 +55,6 @@ def main():
     torch.cuda.synchronize()
     generation_started_at = time.perf_counter()
     # do_sample=Falseで、毎回もっとも確率の高いトークンを選ばせる
-    # 乱数でトークンを選ばないので、打つたびに選び方が変わることは無い
     output_ids = model.generate(
         **inputs, max_new_tokens=args.max_new_tokens, do_sample=False
     )

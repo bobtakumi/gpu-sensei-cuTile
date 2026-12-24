@@ -102,7 +102,7 @@ def attention(Q, K, V):
     scale_mask_args = (S, qk_scale, is_causal, TILE_M, TILE_N)
     ct.launch(stream, scale_mask_grid, scale_mask_kernel, scale_mask_args)
 
-    # 12.3-7 カーネル起動3: P = softmax(S)（第8章のsoftmax）
+    # 12.3-7 カーネル起動3: P = softmax(S′)（配列はS。第8章のsoftmax）
 
     # 1行を1つのブロックで処理するため、Sの総行数をグリッドの大きさにする
     num_softmax_rows = num_q_heads * seq_len_q

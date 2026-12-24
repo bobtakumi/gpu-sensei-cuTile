@@ -1,6 +1,6 @@
 # 第 1 章 本書の目的と構成
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/positioning
+- 本文: `book/01-positioning.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/positioning ）
 
 ## 節
 

@@ -1,6 +1,6 @@
 # 第 11 章 mini-infer
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/mini-infer-baseline
+- 本文: `book/11-mini-infer-baseline.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/mini-infer-baseline ）
 
 ## 節
 

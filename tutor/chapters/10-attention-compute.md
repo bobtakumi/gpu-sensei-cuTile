@@ -1,6 +1,6 @@
 # 第 10 章 Attention の実装と推論の計算量
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/attention-compute
+- 本文: `book/10-attention-compute.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/attention-compute ）
 
 ## 節
 

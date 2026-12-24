@@ -1,6 +1,6 @@
 # 第 7 章 測定とプロファイリング
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/profile-and-metrics
+- 本文: `book/07-profile-and-metrics.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/profile-and-metrics ）
 
 ## 節
 

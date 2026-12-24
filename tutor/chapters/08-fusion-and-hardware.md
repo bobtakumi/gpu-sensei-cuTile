@@ -1,6 +1,6 @@
 # 第 8 章 ハードウェア制約とパフォーマンス改善
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/fusion-and-hardware
+- 本文: `book/08-fusion-and-hardware.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/fusion-and-hardware ）
 
 ## 節
 

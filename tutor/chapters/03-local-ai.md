@@ -1,6 +1,6 @@
 # 第 3 章 手元の GPU で AI ワークロードを動かす
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/local-ai
+- 本文: `book/03-local-ai.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/local-ai ）
 
 ## 節
 

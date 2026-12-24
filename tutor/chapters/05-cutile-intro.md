@@ -1,6 +1,6 @@
 # 第 5 章 cuTile Python とは
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/cutile-intro
+- 本文: `book/05-cutile-intro.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/cutile-intro ）
 
 ## 節
 

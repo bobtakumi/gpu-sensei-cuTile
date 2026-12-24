@@ -1,6 +1,6 @@
 # 第 12 章 ナイーブな Attention の実装
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/mini-infer-naive
+- 本文: `book/12-mini-infer-naive.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/mini-infer-naive ）
 
 ## 節
 
@@ -10,7 +10,7 @@
 	- 12.3.1 カーネルに渡す配列の準備
 	- 12.3.2 カーネル起動1（S = QKᵀ）
 	- 12.3.3 カーネル起動2（倍率と因果マスク）
-	- 12.3.4 カーネル起動3（P = softmax(S)）
+	- 12.3.4 カーネル起動3（P = softmax(S′)）
 	- 12.3.5 カーネル起動4（Out = PV）
 - 12.4 単体でのSDPAとの突き合わせ
 - 12.5 差し替え後のカーネルの記録と速さ
@@ -27,7 +27,7 @@
 - 図12.8 カーネル起動2（倍率と因果マスク）のグリッドと、読む配列・書く配列（12.3.3 カーネル起動2（倍率と因果マスク））
 - 図12.9 12.3-6のscale_mask_kernelのブロックが処理する端のタイル3枚（prefill）（12.3.3 カーネル起動2（倍率と因果マスク））
 - 図12.10 12.3-6のscale_mask_kernelで1つのブロックが処理するタイル（decode）（12.3.3 カーネル起動2（倍率と因果マスク））
-- 図12.11 カーネル起動3（P = softmax(S)）のグリッドと、読む配列・書く配列（12.3.4 カーネル起動3（P = softmax(S)））
+- 図12.11 カーネル起動3（P = softmax(S′)）のグリッドと、読む配列・書く配列（12.3.4 カーネル起動3（P = softmax(S′)））
 - 図12.12 カーネル起動4（Out = PV）のグリッドと、読む配列・書く配列（12.3.5 カーネル起動4（Out = PV））
 - 図12.13 3水準のプロンプト長でのprefillの実行時間とdecodeの生成速度（10組の中央値）（12.5 差し替え後のカーネルの記録と速さ）
 
@@ -43,7 +43,7 @@
 | 12.3-4 | 第6章のmatmul_kernelに、行列の枚数の軸を足した行列積 | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
 | 12.3-5 | カーネル起動2: Sに1/√dを掛けてマスクする | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
 | 12.3-6 | Sのタイルに1/√dを掛け、因果マスクの位置を −∞ にする | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
-| 12.3-7 | カーネル起動3: P = softmax(S)（第8章のsoftmax） | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
+| 12.3-7 | カーネル起動3: P = softmax(S′)（配列はS。第8章のsoftmax） | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
 | 12.3-8 | カーネル起動4: Out = P V（batch_matmul_kernel） | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
 | 12.4-1 | 単体の突き合わせ: モデルと同じshapeの乱数でSDPAと比べる | `chapters/part3/12-mini-infer-naive/code/cutile_naive_attn.py` |
 

@@ -28,7 +28,7 @@ def online_softmax(s, V, tile_size):
     tile_size: タイルの行数
     戻り値: 出力O_i、shapeは [head_dim]
     """
-    # 14.4-1 タイルごとに更新する変数を初期化する
+    # 14.3-1 タイルごとに更新する変数を初期化する
     seq_len, head_dim = V.shape
 
     # 処理したタイルまでの最大値を保持する
@@ -38,7 +38,7 @@ def online_softmax(s, V, tile_size):
     # 総和で割る前の出力（長さhead_dimのベクトル）を保持する
     o_i = np.zeros(head_dim)
 
-    # 14.4-2 タイルごとに最大値・総和・出力を更新し、最後に総和で割る
+    # 14.3-2 タイルごとに最大値・総和・出力を更新し、最後に総和で割る
     for tile_start in range(0, seq_len, tile_size):
         # 処理中のタイルbに対応するsと行列Vの行を切り出す
         tile_end = tile_start + tile_size

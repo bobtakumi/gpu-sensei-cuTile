@@ -1,26 +1,20 @@
 # 付録 B RTX 50 系で動かすときの差分
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/app-two-memory
+- 本文: `book/B-app-two-memory.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/app-two-memory ）
 
 ## 節
 
 - B.1 メモリが16 GBのGPUでのmini-infer
-- B.2 メモリが8 GBのGPUで絞るトークン数
+- B.2 メモリが8 GBのGPUで実行する場合の注意点
 - B.3 パフォーマンスカウンタの権限設定
 
 ## 図
 
-- 図B.1 入力のトークン数とGPUのメモリ使用量の最大（B.2 メモリが8 GBのGPUで絞るトークン数）
+- 図B.1 入力のトークン数とGPUのメモリ使用量の最大（B.2 メモリが8 GBのGPUで実行する場合の注意点）
 
 ## コマンドと出力例
 
 出力例はDGX Sparkのものです。時間や速さの値は環境で変わります。
-
-### B.1 メモリが16 GBのGPUでのmini-infer
-
-```bash
-nvidia-smi
-```
 
 ### B.3 パフォーマンスカウンタの権限設定
 

@@ -1,6 +1,6 @@
 # 第 6 章 ベクトル加算と行列積
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/cutile-first-step
+- 本文: `book/06-cutile-first-step.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/cutile-first-step ）
 
 ## 節
 

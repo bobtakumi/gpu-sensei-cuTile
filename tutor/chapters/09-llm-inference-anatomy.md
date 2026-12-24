@@ -1,6 +1,6 @@
 # 第 9 章 LLM 推論の仕組み
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/llm-inference-anatomy
+- 本文: `book/09-llm-inference-anatomy.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/llm-inference-anatomy ）
 
 ## 節
 

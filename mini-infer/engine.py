@@ -49,9 +49,9 @@ class Engine:
         return self.tokenizer.decode(token_ids[0], skip_special_tokens=True)
 
     def select_token(self, logits):
-        # 最後の位置で最大ロジットのトークンを選ぶ（貪欲法）
+        # 最大ロジットのトークンを選ぶ（貪欲法）
         # 引数logitsは [1, 1, 語彙数]、戻り値は [1, 1]
-        return logits[:, -1:].argmax(dim=-1)
+        return logits.argmax(dim=-1)
 
     # 推論モードで実行する（勾配を計算するための情報を残さない）
     @torch.inference_mode()

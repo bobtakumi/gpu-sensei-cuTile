@@ -1,6 +1,6 @@
 # 第 4 章 GPU 処理の概要
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/gpu-overview
+- 本文: `book/04-gpu-overview.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/gpu-overview ）
 
 ## 節
 

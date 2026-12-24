@@ -1,6 +1,6 @@
 # 第 2 章 GPU 並列処理入門
 
-- 本文: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/parallel-intro
+- 本文: `book/02-parallel-intro.md`（Web: https://zenn.dev/bobtk/books/gpu-sensei-cutile-python/viewer/parallel-intro ）
 
 ## 節
 
@@ -29,5 +29,5 @@
 ## 図
 
 - 図2.1 描画パイプラインの並列のイメージ。2つの三角形は互いの計算結果を待たずに同時に進む（2.2.1 描画処理の特徴）
-- 図2.2 統合シェーダへの移行のイメージ。統合シェーダは同じ演算器の割り当てを瞬間ごとに変え、アイドル状態の演算器をなくす（2.2.2 シェーダからCUDAへ）
+- 図2.2 統合シェーダへの移行のイメージ。統合シェーダは同じ演算器の割り当てを瞬間ごとに変え、アイドル状態の演算器を減らす（2.2.2 シェーダからCUDAへ）
 - 図2.3 CPUとGPUの面積の割り当てのイメージ。CPUは面積の多くを制御と、よく使うデータを置いておくキャッシュに、GPUは多数の演算器と、チップの外のメモリであるDRAMとの接続に割り当てる（2.4 CPUとGPUのチップ面積の割り当て）
