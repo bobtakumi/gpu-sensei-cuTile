@@ -4,7 +4,7 @@
 
 ## 使い方
 
-- 本の第 3 章の手順で、`container/` からイメージを組み、`bash container/run.sh` でコンテナに入ります
+- 本の第 3 章の手順で、`container/` からイメージを組み、`bash container/run.sh` でコンテナを起動します
 - 本文のコマンドは、コンテナの中で打ちます。このリポジトリはコンテナの中の `~/gpu-sensei-cuTile` に見えます
 - イメージは、本書の値を採ったときの CUDA・ncu・nsys・Python と、本文の `uv pip install` が入れるパッケージのバージョン(`container/versions.txt`)を固定しています
 - 第 4 章の `vecadd_cuda.py` を動かすときは、コンテナの中のリポジトリの最上位で `uv pip install cupy-cuda13x cuda-core` を実行して 2 つのパッケージを足します
@@ -51,3 +51,4 @@
 ## ライセンス
 
 - 掲載コードは MIT ライセンスです(`LICENSE`)
+- コンテナの土台に使う `nvidia/cuda` のイメージは MIT の対象外で、[NVIDIA Deep Learning Container License](https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license) に従います
