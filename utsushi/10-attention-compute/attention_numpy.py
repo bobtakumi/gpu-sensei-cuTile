@@ -9,7 +9,7 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
-# LLM-jp-4.1 8Bの諸元（10.1節）
+# LLM-jp-4.2 8Bの諸元（10.1節）
 HEAD_DIM = 128
 
 

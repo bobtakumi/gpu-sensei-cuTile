@@ -1,6 +1,6 @@
 # mini-infer
 
-本書 Part 3 の土台になる小さな推論コードです。Hugging Face Transformers で `llm-jp/llm-jp-4.1-8b-thinking` を bfloat16 で読み込み、各層の Attention の計算だけを、章ごとに書く cuTile Python のモジュールへ差し替えて推論します。トークナイズ・重みの読み込み・Q/K/V の射影・RoPE・KV キャッシュは Transformers に任せ、prefill と decode のループはこのコードが自分で回します。バッチ 1・パディングなしが前提です。
+本書 Part 3 の土台になる小さな推論コードです。Hugging Face Transformers で `llm-jp/llm-jp-4.2-8b-thinking` を bfloat16 で読み込み、各層の Attention の計算だけを、章ごとに書く cuTile Python のモジュールへ差し替えて推論します。トークナイズ・重みの読み込み・Q/K/V の射影・RoPE・KV キャッシュは Transformers に任せ、prefill と decode のループはこのコードが自分で回します。バッチ 1・パディングなしが前提です。
 
 このコードは実運用向けではなく、章のモジュール(cuTile Python のカーネル)を写経して動かし、測るための土台です。読者は章のモジュールに加えて、このコードの働きのある部分(Attention のモジュールとモデルの読み込み・prefill の 1 回・decode の 1 ステップ・計測・走ったカーネルの記録と内訳)も写経します。import・設定の値・画面に出す行のような決まり文句は写経せず、写経ファイルに最初から在ります。写経の単位は、コードの中の `# 11.4-1` のような番号(章・節の番号と連番)で、本文の枠と写経ファイルの印に同じ番号が付いています。
 

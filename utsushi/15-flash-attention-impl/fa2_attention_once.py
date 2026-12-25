@@ -8,7 +8,7 @@ import torch
 
 # 本書の第15章で作ったFlashAttention-2のAttention
 from gpusensei.ch15.cutile_fa2_attn import attention
-# LLM-jp-4.1 8Bのヘッド数とヘッド次元を定義したmini-inferの設定
+# LLM-jp-4.2 8Bのヘッド数とヘッド次元を定義したmini-inferの設定
 from gpusensei.mini_infer import config
 
 # ── 写経 15.3-1 入力を作り、ncuに測らせるAttentionを1回呼ぶ ──

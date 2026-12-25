@@ -10,7 +10,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 # 本書の4bit量子化の設定
 from gpusensei.ch03.quant_4bit import make_4bit_config
 
-MODEL_NAME = "llm-jp/llm-jp-4.1-8b-thinking"
+MODEL_NAME = "llm-jp/llm-jp-4.2-8b-thinking"
 
 
 def main():

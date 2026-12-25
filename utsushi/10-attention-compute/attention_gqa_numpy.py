@@ -11,7 +11,7 @@ import torch.nn.functional as F
 
 from attention_numpy import attention_causal
 
-# LLM-jp-4.1 8Bの諸元（10.1節）
+# LLM-jp-4.2 8Bの諸元（10.1節）
 NUM_Q_HEADS = 32
 NUM_KV_HEADS = 8
 HEAD_DIM = 128

@@ -14,7 +14,7 @@
 - cuTile Python（5.1 cuTile Pythonとは何か）
 - CUDA Tile（5.1 cuTile Pythonとは何か）
 - DSL（Domain-Specific Language）（5.1 cuTile Pythonとは何か）
-- ブロック（block）（5.1 cuTile Pythonとは何か）
+- [ブロック（block）](https://docs.nvidia.com/cuda/cutile-python/execution.html)（5.1 cuTile Pythonとは何か）
 - PTX（Parallel Thread Execution）（5.2 コンパイラの役割とTile IR）
 - 中間表現（IR: Intermediate Representation）（5.2 コンパイラの役割とTile IR）
 - JITコンパイル（Just-In-Timeコンパイル）（5.2 コンパイラの役割とTile IR）

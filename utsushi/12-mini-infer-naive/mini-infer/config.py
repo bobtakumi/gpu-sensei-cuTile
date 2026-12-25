@@ -22,8 +22,8 @@ PROFILED_ATTN_KERNELS = ("flash_fwd",)
 # どの章でも書き換えない値
 # --------------------------------------------------
 
-# 読み込むモデル（LLM-jp-4.1 8B）の名前
-MODEL_NAME = "llm-jp/llm-jp-4.1-8b-thinking"
+# 読み込むモデル（LLM-jp-4.2 8B）の名前
+MODEL_NAME = "llm-jp/llm-jp-4.2-8b-thinking"
 
 # 読み込むモデルの諸元（第10章）
 # Qのヘッド数

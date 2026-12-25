@@ -7,7 +7,7 @@ import torch.nn.functional as F
 
 from attention_numpy import attention_causal
 
-# LLM-jp-4.1 8Bの諸元（10.1節）
+# LLM-jp-4.2 8Bの諸元（10.1節）
 NUM_Q_HEADS = 32
 NUM_KV_HEADS = 8
 HEAD_DIM = 128
@@ -24,7 +24,7 @@ def attention_gqa(Q, K, V):
 
     num_q_heads, _, _ = Q.shape
     num_kv_heads, _, _ = K.shape
-    # 1本のK/Vのヘッドを共有するQのヘッドの数（LLM-jp-4.1 8Bでは4本）
+    # 1本のK/Vのヘッドを共有するQのヘッドの数（LLM-jp-4.2 8Bでは4本）
     query_group_size = num_q_heads // num_kv_heads
     outputs = []
     for head_q_idx in range(num_q_heads):

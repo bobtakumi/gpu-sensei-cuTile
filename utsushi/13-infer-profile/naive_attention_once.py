@@ -10,7 +10,7 @@ import torch
 
 # 第12章で作ったナイーブなAttention
 from gpusensei.ch12.cutile_naive_attn import attention
-# LLM-jp-4.1 8Bのヘッド数とヘッド次元を定義したmini-inferの設定
+# LLM-jp-4.2 8Bのヘッド数とヘッド次元を定義したmini-inferの設定
 from gpusensei.mini_infer import config
 
 # ── 写経 13.2-1 ナイーブなAttentionの1回分の呼び出し ──

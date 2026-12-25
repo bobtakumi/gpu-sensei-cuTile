@@ -53,15 +53,13 @@ python mini-infer/bench_speed.py
 
 ```
 Attention: sdpa / prompt: 6 トークン
-Run 1: prefill 0.0761 秒, decode 12.93 tokens/sec
-Run 2: prefill 0.0765 秒, decode 12.93 tokens/sec
-Run 3: prefill 0.0776 秒, decode 12.90 tokens/sec
+Run 1: prefill 0.0766 秒, decode 12.94 tokens/sec
+Run 2: prefill 0.0822 秒, decode 12.92 tokens/sec
+Run 3: prefill 0.0763 秒, decode 12.92 tokens/sec
 広がるのは、
 
-- 静かな湖面に映る山々
-- 朝日の光が水面にキラキラと跳ねる様子
-
-です。
+- 静かな湖と、
+- 緑の木々が揺れる森、
 …
 ```
 

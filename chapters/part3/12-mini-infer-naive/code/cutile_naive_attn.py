@@ -58,7 +58,7 @@ def attention(Q, K, V):
     # torch.empty_likeを使うとprefillのQの並びを引き継ぎ、Out.viewがエラーになる
     Out = torch.empty(Q.shape, dtype=Q.dtype, device="cuda")
 
-    # K/Vのヘッド1本を共有するQのヘッドの本数（LLM-jp-4.1 8Bでは32 ÷ 8 = 4本）
+    # K/Vのヘッド1本を共有するQのヘッドの本数（LLM-jp-4.2 8Bでは32 ÷ 8 = 4本）
     query_group_size = num_q_heads // num_kv_heads
     # 共有するQのヘッドを縦に並べたときの行数
     num_grouped_rows = query_group_size * seq_len_q

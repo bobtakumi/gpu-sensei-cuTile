@@ -74,15 +74,12 @@ python mini-infer/bench_speed.py
 
 ```
 Attention: cutile_naive_attn / prompt: 6 トークン
-Run 1: prefill 0.0768 秒, decode 12.83 tokens/sec
-Run 2: prefill 0.0777 秒, decode 12.88 tokens/sec
-Run 3: prefill 0.0775 秒, decode 12.87 tokens/sec
+Run 1: prefill 0.0766 秒, decode 12.91 tokens/sec
+Run 2: prefill 0.0768 秒, decode 12.88 tokens/sec
+Run 3: prefill 0.0774 秒, decode 12.89 tokens/sec
 広がるのは、
 
-- 静かな湖と、
-- 山々が連なる風景です。
-
-この景色は、まるで絵画のように美しく、心が洗われるような感覚になります。
+> **「未来」** と呼ばれる、まだ見ぬ世界への扉。
 …
 ```
 
