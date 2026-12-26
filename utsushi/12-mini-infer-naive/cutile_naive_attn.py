@@ -57,8 +57,7 @@ def scale_mask_kernel(S, qk_scale, CAUSAL: ConstBool,
 @ct.kernel
 def batch_matmul_kernel(
     A, B, C,
-    TILE_M: ct.Constant[int], TILE_N: ct.Constant[int],
-    TILE_K: ct.Constant[int]
+    TILE_M: ConstInt, TILE_N: ConstInt, TILE_K: ConstInt
 ):
     # ── 写経 12.3-4 第6章のmatmul_kernelに、行列の枚数の軸を足した行列積 ──
     pass  # 書いたらこの行を消す
