@@ -1,6 +1,6 @@
 # GPU-Sensei
 
-教科書「cuTile Pythonで学ぶGPUプログラミング」の掲載コードを置いたリポジトリです。
+教科書「cuTile Pythonで学ぶGPUプログラミング」の掲載コードと本文を置いたリポジトリです。
 
 ## 使い方
 
@@ -16,6 +16,7 @@
 - `mini-infer/` — Part 3 で育てる小さな推論器
 - `container/` — 本文のコマンドを打つコンテナの定義(`Dockerfile`)・起動のスクリプト(`run.sh`)・パッケージのバージョンの一覧(`versions.txt`)
 - `utsushi/` — 各章の写経用のファイル(第 11・12 章は `mini-infer/` 一式も含む)
+- `book/` — 教科書の本文と図([目次](book/README.md))。コーディングエージェントが手元で読めるように置いています
 - `AGENTS.md`・`CLAUDE.md`・`.agents/`・`.claude/`・`tutor/` — コーディングエージェントを、本書のチューターとして動かすための指示書と章の地図
 
 ## コーディングエージェントと一緒に読む
@@ -52,3 +53,4 @@
 
 - 掲載コードは MIT ライセンスです(`LICENSE`)
 - コンテナの土台に使う `nvidia/cuda` のイメージは MIT の対象外で、[NVIDIA Deep Learning Container License](https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license) に従います
+- `book/` の文章と図は MIT ライセンスの対象外で、著作権は著者にあります
