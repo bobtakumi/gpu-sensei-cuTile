@@ -34,7 +34,7 @@
 - `mini-infer` を実行するときは、リポジトリのルートで本文のコマンドの `mini-infer/bench_speed.py` を `utsushi/11-mini-infer-baseline/mini-infer/bench_speed.py` のように替えて打ちます
 - ncu の設定ファイル `config.ncu-cfg` と `sections/` も写経のフォルダにあるため、ncu のコマンドもそのまま打てます
 - 後の章と `mini-infer` が `gpusensei.ch06` などの名前で import するのは `chapters/` の掲載コードであるため、前の章の写経が途中でも後の章は動きます
-- `utsushi/` に無い掲載コード(第 3・4 章のコード、第 7 章の `bench_kernels.py` など)は写経せず、本文のコマンドのとおり `chapters/` のものを打ちます
+- `utsushi/` に無い掲載コード(第 3 章のコード、第 7 章の `bench_kernels.py` など)は写経せず、本文のコマンドのとおり `chapters/` のものを打ちます(第 4 章の `vecadd_cuda.py` は本文では実行しません)
 
 ## 出力の見方
 

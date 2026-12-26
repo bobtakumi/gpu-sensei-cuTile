@@ -20,6 +20,7 @@
 ## この章で説明する用語
 
 - FlashAttention（）
+- 部分Softmax（14.2.2 総和で割る前の値）
 - オンラインSoftmax（online softmax）（14.2.4 タイルに分けても結果が同じになる理由）
 
 ## 図
